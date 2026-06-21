@@ -10,6 +10,8 @@ Import the ZIP straight from your iPhone. Get instant visualizations, compare an
 [![No build step](https://img.shields.io/badge/build-none-brightgreen)](#)
 [![Single file](https://img.shields.io/badge/single--file-HTML-blue)](#)
 [![Works offline](https://img.shields.io/badge/works-offline-success)](#)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/711it)
+[![PayPal](https://img.shields.io/badge/PayPal-tip-00457C?logo=paypal&logoColor=white)](https://paypal.me/711IT)
 
 **🌐 [Live demo](https://pit711.github.io/apple-health-dashboard/)** &nbsp;·&nbsp; [Report a bug](https://github.com/pit711/apple-health-dashboard/issues/new?template=bug_report.yml)
 
@@ -147,6 +149,13 @@ This tool is not a medical device. Do not make medical decisions based on this d
 ## ⚠️ Disclaimer
 
 This is an analysis tool, not a medical device. Visualizations are based on data your devices recorded; accuracy depends on the sensors. Don't make medical decisions based on this dashboard alone — talk to your doctor.
+
+## ☕ Support
+
+This project is free and open-source. If it's useful to you, a small tip keeps it going:
+
+- ☕ **Ko-fi:** https://ko-fi.com/711it
+- 💸 **PayPal:** https://paypal.me/711IT
 
 ## 🙏 Acknowledgments
 
