@@ -13,7 +13,7 @@ Loads the export ZIP from the iPhone, shows charts, compares metrics, computes c
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-support-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/711it)
 [![PayPal](https://img.shields.io/badge/PayPal-tip-00457C?logo=paypal&logoColor=white)](https://paypal.me/711IT)
 
-**🌐 [Live demo](https://pit711.github.io/apple-health-dashboard/)** &nbsp;·&nbsp; [Report a bug](https://github.com/pit711/apple-health-dashboard/issues/new?template=bug_report.yml)
+**[Live demo](https://pit711.github.io/apple-health-dashboard/)** &nbsp;·&nbsp; [Report a bug](https://github.com/pit711/apple-health-dashboard/issues/new?template=bug_report.yml)
 
 </div>
 
@@ -37,13 +37,13 @@ Loads the export ZIP from the iPhone, shows charts, compares metrics, computes c
 
 ### Live demo
 
-Open **https://pit711.github.io/apple-health-dashboard/** and drop your export there. Nothing is uploaded — the page runs entirely in your browser.
+Open **https://pit711.github.io/apple-health-dashboard/** and drop your export there.
 
 ### Local
 
 1. Download [`index.html`](index.html) (or clone this repo)
-2. Open it in any modern browser (Chrome, Firefox, Safari, Edge)
-3. Save it anywhere — works offline after the first load
+2. Open it in a browser (Chrome, Firefox, Safari, Edge)
+3. Works offline after the first load
 
 ### Health export
 
@@ -97,7 +97,7 @@ JavaScript's V8 engine has a maximum string length of ~512 MB. A parser that rea
 | **Other** | Blood glucose, dietary water/energy, mindful sessions, audio exposure, walking speed/step length |
 | **Workouts** | All workout types with duration, energy, distance |
 
-Missing a metric? [Open an issue](https://github.com/pit711/apple-health-dashboard/issues/new?template=new_metric.yml) — adding new ones takes about 30 seconds.
+Missing a metric? [Open an issue](https://github.com/pit711/apple-health-dashboard/issues/new?template=new_metric.yml).
 
 ## Browsers
 
@@ -111,9 +111,9 @@ Missing a metric? [Open an issue](https://github.com/pit711/apple-health-dashboa
 ## Privacy
 
 - **No network requests** for your data — everything happens in the browser
-- **Two CDN dependencies** loaded on first open: Chart.js and JSZip (these don't see your data — they're libraries, not services)
+- **Two CDN dependencies** loaded on first open: Chart.js and JSZip (libraries, not services; they receive no data)
 - **No cookies, no localStorage, no analytics, no tracking**
-- **Open source** — read the code and verify yourself
+- **Open source**
 
 ## Tech stack
 
@@ -140,14 +140,14 @@ This is an analysis tool, not a medical device. Visualizations are based on data
 
 ## License
 
-[MIT](LICENSE) — do whatever you want, no warranty.
+[MIT](LICENSE), no warranty.
 
 ## Support
 
 This project is free and open-source. Tips:
 
-- ☕ **Ko-fi:** https://ko-fi.com/711it
-- 💸 **PayPal:** https://paypal.me/711IT
+- **Ko-fi:** https://ko-fi.com/711it
+- **PayPal:** https://paypal.me/711IT
 
 ## Acknowledgments
 
